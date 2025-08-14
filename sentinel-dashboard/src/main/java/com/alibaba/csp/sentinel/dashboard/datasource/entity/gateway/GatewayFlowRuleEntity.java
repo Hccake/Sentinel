@@ -211,7 +211,7 @@ public class GatewayFlowRuleEntity implements RuleEntity {
 
     @Override
     public Rule toRule() {
-        return null;
+        return this.toGatewayFlowRule();
     }
 
     public Date getGmtModified() {
