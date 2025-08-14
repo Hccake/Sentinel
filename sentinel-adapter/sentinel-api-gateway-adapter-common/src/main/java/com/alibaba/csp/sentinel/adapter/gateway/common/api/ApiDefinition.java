@@ -18,13 +18,15 @@ package com.alibaba.csp.sentinel.adapter.gateway.common.api;
 import java.util.Objects;
 import java.util.Set;
 
+import com.alibaba.csp.sentinel.slots.block.Rule;
+
 /**
  * A group of HTTP API patterns.
  *
  * @author Eric Zhao
  * @since 1.6.0
  */
-public class ApiDefinition {
+public class ApiDefinition implements Rule {
 
     private String apiName;
     private Set<ApiPredicateItem> predicateItems;
@@ -77,5 +79,10 @@ public class ApiDefinition {
             "apiName='" + apiName + '\'' +
             ", predicateItems=" + predicateItems +
             '}';
+    }
+
+    @Override
+    public String getResource() {
+        return this.apiName;
     }
 }

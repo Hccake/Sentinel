@@ -43,5 +43,8 @@ public final class NacosConfigConstants {
     public static final String SERVER_FLOW_CONFIG_DATA_ID_POSTFIX = "-cs-flow-config";
     public static final String SERVER_NAMESPACE_SET_DATA_ID_POSTFIX = "-cs-namespace-set";
 
+
+    public static final String DASHBOARD_DATA_ID_SUBFIX = "-dashboard";
+
     private NacosConfigConstants() {}
 }

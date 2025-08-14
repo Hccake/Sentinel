@@ -169,7 +169,7 @@ public class ApiDefinitionEntity implements RuleEntity {
 
     @Override
     public Rule toRule() {
-        return null;
+        return this.toApiDefinition();
     }
 
     @Override

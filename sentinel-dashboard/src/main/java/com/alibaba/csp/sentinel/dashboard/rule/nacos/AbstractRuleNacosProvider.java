@@ -45,7 +45,7 @@ public abstract class AbstractRuleNacosProvider<R extends RuleEntity> implements
 
     @Override
     public List<R> getRules(String appName) throws Exception {
-        String rules = configService.getConfig(appName + this.dataIdPostFix,
+        String rules = configService.getConfig(appName + this.dataIdPostFix + NacosConfigConstants.DASHBOARD_DATA_ID_SUBFIX,
             this.groupId, 3000);
         if (StringUtil.isEmpty(rules)) {
             return new ArrayList<>();
